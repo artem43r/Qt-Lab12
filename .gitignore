@@ -1,0 +1,13 @@
+build*/
+debug/
+release/
+.qmake.stash
+Makefile*
+*.pro.user*
+*.exe
+*.obj
+*.o
+*.log
+cache/
+settings.ini
+diary.json
